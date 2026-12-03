@@ -1,0 +1,3 @@
+.DS_Store
+# Terlalu besar untuk GitHub (>100MB); unduh dari https://dblp.org/xml/dblp.xml.gz
+data/dblp.xml.gz
