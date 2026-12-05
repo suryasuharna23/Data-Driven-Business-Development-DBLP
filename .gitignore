@@ -5,3 +5,4 @@ data/dblp.xml.gz
 cache/
 .ipynb_checkpoints/
 __pycache__/
+data/external/
