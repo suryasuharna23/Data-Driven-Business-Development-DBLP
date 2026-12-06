@@ -2,7 +2,9 @@
 # Terlalu besar untuk GitHub (>100MB); unduh dari https://dblp.org/xml/dblp.xml.gz
 data/dblp.xml.gz
 .venv/
-cache/
+# cache dibangun ulang oleh notebook, kecuali model topik NMF yang disimpan agar nomor dan isi topik sama untuk semua anggota tim
+cache/*
+!cache/topic_model_k150_n60000_2cae0179.pkl
 .ipynb_checkpoints/
 __pycache__/
 data/external/
